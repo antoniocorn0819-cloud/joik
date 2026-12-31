@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bxa551ibw80i3"]
+
+[ext_resource type="Script" uid="uid://d0n5oyo3u2wut" path="res://Scenes/Backgrounds/Prologue/background.gd" id="1_4jfe3"]
+[ext_resource type="Texture2D" uid="uid://bddv601q81d7l" path="res://icon.svg" id="3_stgtq"]
+[ext_resource type="Script" uid="uid://1btablnue1rr" path="res://Scripts/Decorations/Backgrounds/p_cloud_manager.gd" id="4_he7ej"]
+
+[node name="Background" type="Node2D" unique_id=1166646806]
+script = ExtResource("1_4jfe3")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1248155629]
+z_index = -1000
+offset_left = -2000.0
+offset_top = -1000.0
+offset_right = 2000.0
+offset_bottom = 1000.0
+color = Color(0.5686275, 0.8901961, 0.92156863, 1)
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=2103143337]
+position = Vector2(-513, -679)
+texture = ExtResource("3_stgtq")
+
+[node name="manager" type="Node2D" parent="." unique_id=740661279]
+script = ExtResource("4_he7ej")

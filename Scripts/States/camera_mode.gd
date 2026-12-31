@@ -14,7 +14,7 @@ func input(event):
 	input_vector = Input.get_vector("ui_left","ui_right","ui_up","ui_down")
 	if event.is_action_pressed("camera_swap"):
 		Transition.emit(self, Constants.StateIdentifiers.Moving)
-		print("camera_swap")
+
 
 func exit():
 	character.camera.global_position = character.position

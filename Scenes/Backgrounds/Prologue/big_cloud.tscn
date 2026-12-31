@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://do7h2gmm51g4h"]
+
+[ext_resource type="Script" uid="uid://dxnsltg78eklp" path="res://Scripts/Decorations/Backgrounds/big_cloud.gd" id="1_1iog3"]
+[ext_resource type="Texture2D" uid="uid://cwl187p2q71hk" path="res://Assets/Sprites/Backgrounds/Pro/Big Clouds/p_big_cloud1.png" id="2_sghy4"]
+
+[node name="Cloud" type="Node2D" unique_id=1063778872]
+script = ExtResource("1_1iog3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1655813764]
+modulate = Color(0.92, 0.92, 0.92, 0.49019608)
+z_index = -10
+texture = ExtResource("2_sghy4")

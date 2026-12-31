@@ -16,7 +16,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="joik"
 run/main_scene="uid://bvqpbwe832nig"
-config/features=PackedStringArray("4.6", "GL Compatibility")
+config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [audio]
@@ -28,6 +28,12 @@ buses/default_bus_layout="uid://cntdyuuaqm2q6"
 Master="*res://Scripts/MASTER.gd"
 Audiomanager="*uid://bn87wn6so3xov"
 Constants="*uid://i1h61g1g6dgy"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=640
+window/stretch/mode="viewport"
 
 [input]
 
